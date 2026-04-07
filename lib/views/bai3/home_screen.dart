@@ -1,0 +1,24 @@
+import 'package:flutter/material.dart';
+import 'settings_screen.dart';
+
+class HomeScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text("Home - Bài 3")),
+      body: Center(
+        child: ElevatedButton(
+          child: Text("Go to Settings"),
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => SettingsScreen(),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
