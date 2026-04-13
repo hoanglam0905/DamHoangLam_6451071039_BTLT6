@@ -7,7 +7,7 @@ class ProfileScreen extends StatelessWidget {
         ModalRoute.of(context)?.settings.arguments as String?;
 
     return Scaffold(
-      appBar: AppBar(title: Text("Profile")),
+      appBar: AppBar(title: Text("Profile - 6451071039")),
       body: Center(
         child: Text(
           "Hello, $username",

@@ -5,6 +5,8 @@ import 'views/bai3/home_screen.dart' as bai3;
 import 'views/bai1/about_screen.dart';
 import 'views/bai2/profile_screen.dart';
 import 'views/bai3/settings_screen.dart';
+import 'views/bai4/home_screen.dart' as bai4;
+import 'views/bai5/home_screen.dart' as bai5;
 
 void main() {
   runApp(MyApp());
@@ -23,7 +25,9 @@ class MyApp extends StatelessWidget {
         '/bai2': (context) => bai2.HomeScreen(),
         '/profile': (context) => ProfileScreen(),
         '/bai3': (context) => bai3.HomeScreen(),
-        '/settings': (context) => SettingsScreen(),  
+        '/settings': (context) => SettingsScreen(),
+        '/bai4': (context) => bai4.HomeScreen(),
+        '/bai5': (context) => bai5.HomeScreen(),
       },
     );
   }
@@ -54,6 +58,18 @@ class MenuScreen extends StatelessWidget {
               child: Text("Bài 3"),
               onPressed: () {
                 Navigator.pushNamed(context, '/bai3');
+              },
+            ),
+            ElevatedButton(
+              child: Text("Bài 4"),
+              onPressed: () {
+                Navigator.pushNamed(context, '/bai4');
+              },
+            ),
+            ElevatedButton(
+              child: Text("Bài 5"),
+              onPressed: () {
+                Navigator.pushNamed(context, '/bai5');
               },
             ),
           ],
